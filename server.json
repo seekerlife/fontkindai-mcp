@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.handwriting-ai.font/fontkind-mcp",
+  "title": "FontKind AI",
+  "description": "Restore personal handwriting from a photo into TTF, create style fonts, and refine with AI editing.",
+  "websiteUrl": "https://font.handwriting-ai.com/handwriting-to-font",
+  "repository": {
+    "url": "https://github.com/seekerlife/fontkindai-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://font.handwriting-ai.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://font.handwriting-ai.com/mcp"
+    }
+  ]
+}
