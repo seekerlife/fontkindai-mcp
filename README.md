@@ -19,7 +19,7 @@ Official remote Model Context Protocol (MCP) server for [FontKind AI](https://fo
 - **Original style fonts + AI font editing**: Generate brand-new style fonts from a text description or a reference image, then use FontKind's character-level AI font editor to refine individual letters and explore creative directions beyond one-shot generation.
 - **Private & commercial-ready**: Projects are private by default. Generated TTF fonts cover 95 ASCII characters (A–Z, a–z, 0–9, 32 punctuation/symbols, and space) and may be used commercially when created from authorized source materials.
 
-> **Product boundary**: FontKind AI is a separate product from [Handwriting AI](https://handwriting-ai.com) with its own credits and subscription. Finished personal fonts can be used in Handwriting AI with the same account.
+> **Product boundary**: FontKind AI is a separate product from [Handwriting AI](https://handwriting-ai.com/en) with its own credits and subscription. Finished personal fonts can be used in Handwriting AI with the same account.
 
 ---
 
